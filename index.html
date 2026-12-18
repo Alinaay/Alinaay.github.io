@@ -4,9 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alina Popova — QA Engineer Portfolio</title>
+<meta name="description" content="Middle QA Engineer with 3.5 years at FlexReality (AR Book, EdTech SaaS): web, mobile, interactive whiteboards, payments, LMS integration, analytics. Case studies and sample QA work.">
+<meta property="og:url" content="https://alinaay.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://alinaay.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Alina Popova — Middle QA Engineer (web, mobile)">
 <meta property="og:description" content="Middle QA Engineer with 3.5 years at FlexReality (AR Book, EdTech SaaS): web, mobile, interactive whiteboards, payments, LMS integration, analytics. Case studies and sample QA work.">
-<meta name="claude:search" content="A personal portfolio site of a manual QA engineer. It shows key numbers, case studies, sample QA artifacts for a fictional product (checklist, test cases, bug report, API and SQL checks) and AI agent skills. Pastel powder-blue and pink look with a test-matrix illustration. Also known as a QA resume page or tester portfolio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2313294b%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Arial,sans-serif%22 font-size=%2228%22 font-weight=%22700%22 fill=%22%23d6e6ff%22 text-anchor=%22middle%22%3EAP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -31,7 +38,7 @@ pre code{background:none;padding:0}
 .in{max-width:1240px;margin:0 auto}
 .lead{font-size:18px;color:var(--mute)}
 nav{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--skyink);padding-inline:max(5vw,16px)}
-nav .in{display:flex;gap:20px;align-items:center;min-height:56px;overflow-x:auto}
+nav .in{display:flex;gap:20px;align-items:center;min-height:56px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}nav .in::-webkit-scrollbar{display:none}
 nav b{font-family:"Space Grotesk";font-size:18px;flex:none;margin-right:auto}
 nav a{text-decoration:none;opacity:.9;flex:none;font-size:15px;padding:12px 0}
 nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
@@ -112,14 +119,14 @@ footer .grid2 p{color:var(--skymute)}
 .contact{list-style:none;padding:0;margin:0;font-size:17px}
 .contact li{padding:10px 0;border-bottom:1px solid var(--line)}
 .contact span{display:inline-block;width:6.5em;opacity:.8}
-.contact a{overflow-wrap:anywhere}
+.contact a{overflow-wrap:anywhere;display:inline-block;min-height:24px;padding-block:2px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--skyink);color:var(--sky);font-weight:600;text-decoration:none}
 .btn.alt{background:transparent;color:var(--skyink);border:1.5px solid var(--skyink)}
 .btn:focus-visible{outline:3px solid var(--bug);outline-offset:2px}
 .edu{padding-left:20px;margin:12px 0 0}.edu li{margin:6px 0}
 .bugs{list-style:none;padding:0;margin:0;display:grid;gap:8px}.bugs li{background:var(--pale);border-left:3px solid var(--bug);border-radius:0;padding:8px 12px}.bugs b{color:var(--ink)}.ac{list-style:none;padding-left:0}tr.grp td{background:var(--pale);font-weight:600}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}.stack tr.grp td{padding-inline-start:0}.stack tr.grp td::before{content:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -141,7 +148,7 @@ footer .grid2 p{color:var(--skymute)}
 <div class="role">Middle QA Engineer · web, mobile · 3.5 years · Lviv, Ukraine</div>
 <p style="margin-bottom:14px;color:var(--skyink)"><b>Middle QA Engineer / QA Analyst</b>, FlexReality · Jul 2023 – Dec 2026</p>
 <p>3.5 years testing AR Book, an EdTech SaaS platform for schools: web app, admin panels, iOS and Android apps, interactive whiteboards and desktop apps. I also tested payments and subscriptions, LMS integration (LTI 1.3), role-based access and analytics. I check data, requests and logs, not only the UI. I also review requirements and join grooming, so many issues are caught before development starts.</p>
-<div class="cta"><a class="btn" href="https://www.linkedin.com/in/alina-popova-8b8242266">LinkedIn profile</a><a class="btn alt" href="assets/Alina_Popova_QA_Engineer_CV.pdf" download>Download CV (PDF)</a><a class="btn alt" href="#contact">Contact me</a></div>
+<div class="cta"><a class="btn" href="https://www.linkedin.com/in/alina-popova-8b8242266" target="_blank" rel="noopener">LinkedIn profile</a><a class="btn alt" href="assets/Alina_Popova_QA_Engineer_CV.pdf" download>Download CV (PDF)</a><a class="btn alt" href="#contact">Contact me</a></div>
 <ul class="chips">
 <li>Test design</li><li>SQL / PostgreSQL</li><li>Mobile (iOS, Android)</li><li>API (GraphQL, Postman)</li><li>LTI 1.3 / LMS</li><li>Analytics QA</li><li>AI-assisted testing</li>
 </ul>
@@ -478,9 +485,9 @@ WHERE o.id = 'ord_1024';
 </div>
 <ul class="contact">
 <li><span>Email</span><a href="mailto:popova.alina.job@gmail.com">popova.alina.job@gmail.com</a></li>
-<li><span>Telegram</span><a href="https://t.me/alinaay_y">@alinaay_y</a></li>
+<li><span>Telegram</span><a href="https://t.me/alinaay_y" target="_blank" rel="noopener">@alinaay_y</a></li>
 <li><span>CV</span><a href="assets/Alina_Popova_QA_Engineer_CV.pdf" download>Download PDF</a></li>
-<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/alina-popova-8b8242266">alina-popova-8b8242266</a></li>
+<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/alina-popova-8b8242266" target="_blank" rel="noopener">alina-popova-8b8242266</a></li>
 <li><span>Location</span>Lviv, Ukraine · remote, hybrid or on-site</li>
 <li><span>Languages</span>Ukrainian (native), English (B1+)</li>
 </ul>
