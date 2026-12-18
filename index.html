@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alina Popova — QA Engineer Portfolio</title>
+<meta property="og:title" content="Alina Popova — Middle QA Engineer (web, mobile)">
+<meta property="og:description" content="Middle QA Engineer with 3.5 years at FlexReality (AR Book, EdTech SaaS): web, mobile, interactive whiteboards, payments, LMS integration, analytics. Case studies and sample QA work.">
+<meta name="claude:search" content="A personal portfolio site of a manual QA engineer. It shows key numbers, case studies, sample QA artifacts for a fictional product (checklist, test cases, bug report, API and SQL checks) and AI agent skills. Pastel powder-blue and pink look with a test-matrix illustration. Also known as a QA resume page or tester portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1424);--ink:light-dark(#13294b,#e6eeff);--mute:light-dark(#4a5f80,#a9b9d6);--sky:light-dark(#d6e6ff,#1a2a47);--skyink:light-dark(#13294b,#e6eeff);--skymute:light-dark(#3d5a85,#b5c7e6);--pinkink:#4a1628;
+--co:light-dark(#2d5bb0,#8fb4ff);--pale:light-dark(#f2f7ff,#131d33);--line:light-dark(#d3e0f5,#26385a);
+--bug:#ff9eb8;--ok:light-dark(#0b8a55,#3ccf8e);--card:light-dark(#ffffff,#10152a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+code{font:14px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;background:var(--pale);padding:1px 5px;border-radius:4px}
+pre{overflow-x:auto;background:var(--pale);border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 14px;font:13.5px/1.55 ui-monospace,Menlo,monospace}
+pre code{background:none;padding:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--skyink);padding-inline:max(5vw,16px)}
+nav .in{display:flex;gap:20px;align-items:center;min-height:56px;overflow-x:auto}
+nav b{font-family:"Space Grotesk";font-size:18px;flex:none;margin-right:auto}
+nav a{text-decoration:none;opacity:.9;flex:none;font-size:15px;padding:12px 0}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--sky);color:var(--skyink);padding-top:clamp(28px,4vw,56px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);margin-bottom:14px}
+.hero .role{font-size:20px;font-weight:500;margin-bottom:16px;opacity:.95}
+.hero p{color:var(--skymute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--co);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px}
+.hero svg{width:100%;height:auto;display:block}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--co);margin-top:clamp(28px,4vw,48px)}
+.figs div{padding:20px 16px 4px 0}
+.figs b{display:block;font:700 clamp(30px,4vw,46px)/1 "Space Grotesk";margin-bottom:6px}
+.figs span{font-size:14.5px;color:var(--skymute)}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.bars{margin-top:8px}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 48px;gap:12px;align-items:center;margin:10px 0}
+.bar i{display:block;height:26px;border-radius:4px;background:var(--bug)}
+.bar.lo i{background:var(--co)}
+.bar b{font-family:"Space Grotesk";text-align:right}
+.note{font-size:14px;color:var(--mute)}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.stat div{background:var(--pale);border-radius:12px;padding:16px}
+.stat b{display:block;font:700 32px/1 "Space Grotesk";color:var(--co);margin-bottom:6px}
+.stat span{font-size:14.5px}
+@media(max-width:560px){.stat{grid-template-columns:1fr}}
+.pale{background:var(--pale)}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:960px){.cases{grid-template-columns:1fr}}
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.case .big{font:700 40px/1 "Space Grotesk";color:var(--co);margin:14px 0 4px}
+.case .big small{font-size:18px;color:var(--mute);font-weight:500}
+.case dl{margin:12px 0 0;font-size:15px}
+.case dt{font-weight:600;margin-top:10px}
+.case dd{margin:2px 0 0;color:var(--mute)}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:2px solid var(--line);margin:22px 0 0}
+.tabs button{flex:none;font:600 15px Inter,sans-serif;color:var(--mute);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:12px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--co);border-color:var(--co)}
+.tabs button:focus-visible{outline:2px solid var(--co);outline-offset:2px}
+.panel{padding-top:22px}
+.panel[hidden]{display:none}
+.panel h4{font:600 17px "Space Grotesk";margin:18px 0 8px}
+.panel ul,.panel ol{padding-left:22px;margin:0 0 12px}
+.panel li{margin:4px 0;max-width:72ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--pale)}
+.risk{border-left:4px solid var(--bug);background:light-dark(#fff2f6,#2a1520);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 14px}
+.ticket{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--card)}
+.ticket p{max-width:none}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--bug);color:var(--pinkink);margin-right:6px}
+.tag.b{background:var(--sky);color:var(--skyink)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+@media(max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.skills{grid-template-columns:1fr}}
+.skill{border-top:3px solid var(--co);padding-top:12px}
+.skill h3{font-size:18px;margin-bottom:6px}
+.skill p{font-size:15px;color:var(--mute)}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+@media(max-width:860px){.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rules div{background:var(--sky);color:var(--skyink);border-radius:12px;padding:16px;font-size:15px}
+.rules b{display:block;font-family:"Space Grotesk";font-size:17px;margin-bottom:4px}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+@media(max-width:860px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tl{grid-template-columns:1fr}}
+.yr{border-top:2px solid var(--ink);padding-top:12px}
+.yr h3{font-size:28px}
+.yr .n{font-size:15px;font-weight:600;color:var(--co);margin:2px 0 8px}
+.yr p{font-size:15px}
+.kw{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.kw li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:14.5px}
+footer{background:var(--sky);color:var(--skyink)}
+footer .grid2 p{color:var(--skymute)}
+.contact{list-style:none;padding:0;margin:0;font-size:17px}
+.contact li{padding:10px 0;border-bottom:1px solid var(--line)}
+.contact span{display:inline-block;width:6.5em;opacity:.8}
+.contact a{overflow-wrap:anywhere}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--skyink);color:var(--sky);font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--skyink);border:1.5px solid var(--skyink)}
+.btn:focus-visible{outline:3px solid var(--bug);outline-offset:2px}
+.edu{padding-left:20px;margin:12px 0 0}.edu li{margin:6px 0}
+.bugs{list-style:none;padding:0;margin:0;display:grid;gap:8px}.bugs li{background:var(--pale);border-left:3px solid var(--bug);border-radius:0;padding:8px 12px}.bugs b{color:var(--ink)}.ac{list-style:none;padding-left:0}tr.grp td{background:var(--pale);font-weight:600}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav><div class="in">
+<b>Alina Popova</b>
+<a href="#impact">Impact</a>
+<a href="#cases">Case studies</a>
+<a href="#work">Sample work</a>
+<a href="#ai">AI in QA</a>
+<a href="#path">Experience</a>
+<a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero"><div class="in">
+<div>
+<h1>Alina Popova</h1>
+<div class="role">Middle QA Engineer · web, mobile · 3.5 years · Lviv, Ukraine</div>
+<p style="margin-bottom:14px;color:var(--skyink)"><b>Middle QA Engineer / QA Analyst</b>, FlexReality · Jul 2023 – Dec 2026</p>
+<p>3.5 years testing AR Book, an EdTech SaaS platform for schools: web app, admin panels, iOS and Android apps, interactive whiteboards and desktop apps. I also tested payments and subscriptions, LMS integration (LTI 1.3), role-based access and analytics. I check data, requests and logs, not only the UI. I also review requirements and join grooming, so many issues are caught before development starts.</p>
+<div class="cta"><a class="btn" href="https://www.linkedin.com/in/alina-popova-8b8242266">LinkedIn profile</a><a class="btn alt" href="assets/Alina_Popova_QA_Engineer_CV.pdf" download>Download CV (PDF)</a><a class="btn alt" href="#contact">Contact me</a></div>
+<ul class="chips">
+<li>Test design</li><li>SQL / PostgreSQL</li><li>Mobile (iOS, Android)</li><li>API (GraphQL, Postman)</li><li>LTI 1.3 / LMS</li><li>Analytics QA</li><li>AI-assisted testing</li>
+</ul>
+</div>
+<svg viewBox="0 0 520 404" role="img" aria-label="Illustration of a test matrix: rows of passed checks with one red cell marking a found bug">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient></defs>
+<rect x="40" y="52" width="460" height="316" rx="16" fill="#9dbcf0" opacity=".7"/>
+<rect x="20" y="30" width="460" height="316" rx="16" fill="url(#g)"/>
+<rect x="20" y="30" width="460" height="46" rx="16" fill="#13294b"/>
+<rect x="20" y="60" width="460" height="16" fill="#13294b"/>
+<circle cx="46" cy="53" r="6" fill="#ff9eb8"/><circle cx="66" cy="53" r="6" fill="#ffd23f"/><circle cx="86" cy="53" r="6" fill="#3ccf8e"/>
+<text x="112" y="58" fill="#fff" font-family="Space Grotesk, sans-serif" font-size="15">role × plan × content × platform</text>
+<g font-family="Inter, sans-serif" font-size="13" fill="#4a5068">
+<text x="40" y="112">Student</text><text x="40" y="160">Teacher</text><text x="40" y="208">Guest</text><text x="40" y="256">Admin</text><text x="40" y="304">Board</text>
+</g>
+<g id="cells"></g>
+<g transform="translate(330 238)">
+<rect x="-6" y="-6" width="60" height="44" rx="8" fill="#ff9eb8"/>
+<ellipse cx="24" cy="18" rx="10" ry="13" fill="#4a1628"/>
+<circle cx="24" cy="3" r="6" fill="#4a1628"/>
+<path d="M14 12 L4 8 M14 20 L3 20 M14 28 L5 33 M34 12 L44 8 M34 20 L45 20 M34 28 L43 33 M21 -2 L17 -8 M27 -2 L31 -8" stroke="#4a1628" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g transform="translate(318 330) rotate(-4)">
+<rect width="182" height="62" rx="10" fill="#ff9eb8"/>
+<text x="14" y="26" fill="#4a1628" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="700">BUG · High</text>
+<text x="14" y="46" fill="#4a1628" font-family="Inter, sans-serif" font-size="12">reproducible, with DB proof</text>
+</g>
+</svg>
+</div>
+<div class="in figs">
+<div><b>1,800+</b><span>of my bugs fixed, plus 210+ improvements implemented</span></div>
+<div><b>3,500+</b><span>test cases written across all platforms</span></div>
+<div><b>−24%</b><span>web regression time, a team result: from 5 days to under 4</span></div>
+<div><b>2–3×</b><span>faster bug reports and test cases with my Claude Code skills</span></div>
+</div>
+</header>
+
+<section class="band" id="impact"><div class="in grid2">
+<div>
+<h2>Half of my bugs are Major or higher</h2>
+<p class="lead">I look for the bugs that hurt users and the business, not cosmetic noise. Every bug comes with steps, expected behavior from the spec and, where it helps, evidence from the database, logs or network.</p>
+<div class="bars" id="bars"></div>
+<p class="note">Severity of 2,369 bugs I filed, July 2023 – December 2026.</p>
+</div>
+<div>
+<h2>Bugs that matter get fixed</h2>
+<p class="lead">2,369 bugs filed from July 2023 to December 2026, around 56 a month, reported to frontend, backend and mobile developers.</p>
+<div class="stat">
+<div><b>99%</b><span>of High-priority bugs fixed (616 of 625)</span></div>
+<div><b>97%</b><span>of Critical and Blocker bugs fixed (89 of 92)</span></div>
+</div>
+<p class="note" style="margin-top:14px">Testing breadth: my bugs cover 86% of the product, weighted by the size of each functional area. I know where the gaps are and why.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="cases"><div class="in">
+<h2>Case studies</h2>
+<p class="lead">Three projects from AR Book at FlexReality.</p>
+<div class="cases">
+<article class="case">
+<h3>Paid content access control</h3>
+<div class="big">54 → 695 <small>test cases</small></div>
+<dl>
+<dt>Situation</dt><dd>Access rules for paid content were inconsistent across roles and plans: individual slides were locked inside lessons users had already bought. The existing 54-case suite didn’t cover the matrix.</dd>
+<dt>What I did</dt><dd>Split the high-level spec by product area, built a test matrix of role × workspace × plan × access type × platform and a case template. Wrote 401 cases myself; a colleague wrote the rest from my template.</dd>
+<dt>Result</dt><dd>The 54-case suite was replaced with 695 cases. 19 bugs and improvements filed, 9 of them for scenarios the requirements had missed.</dd>
+</dl>
+</article>
+<article class="case">
+<h3>LMS integration via LTI 1.3</h3>
+<div class="big">440 <small>of 461 cases written by me</small></div>
+<dl>
+<dt>Scope</dt><dd>Schools connect the platform to Moodle and other LMSs: OAuth 2.0 and OpenID Connect login, role mapping, user provisioning, grades sent back to the LMS.</dd>
+<dt>What I did</dt><dd>Tested it from the first iteration: 122 tickets, 103 of them bugs. Found scenarios the spec did not cover: quizzes in the LMS, mobile layout, switching workspaces in one browser.</dd>
+<dt>Bugs that show depth</dt><dd><ul class="bugs">
+<li><b>Duplicate accounts.</b> One email created several accounts when the user signed in through two different integrations.</li>
+<li><b>Quiz limit bypassed.</b> Students over the set limit could still get into a quiz.</li>
+<li><b>Double analytics event.</b> One user action sent the same event twice, which would double the numbers in reports.</li>
+</ul></dd>
+</dl>
+</article>
+<article class="case">
+<h3>Analytics tracking plan</h3>
+<div class="big">~150 <small>event scenarios</small></div>
+<dl>
+<dt>Situation</dt><dd>The product moved to hybrid analytics with Mixpanel. The story described four new events in general terms.</dd>
+<dt>What I did</dt><dd>Turned it into a tracking plan for three platforms: every place an event fires, by role, with expected property values.</dd>
+<dt>Result</dt><dd>The PM linked the plan to the story. Three developers implemented tracking from it, and I verified it against the same rows. While writing the plan, I found offline and guest-user scenarios that the story had not covered.</dd>
+<dt>Also</dt><dd>Earlier, in 2025, I built two Mixpanel dashboards (web and mobile) to check that events work after each release. The team used them in every release after that.</dd>
+</dl>
+</article>
+</div>
+</div></section>
+
+<section class="band" id="work"><div class="in">
+<h2>Sample work: promo codes at checkout</h2>
+<p class="lead">How I work on one feature, start to finish. The product, StudyNest (an online course platform), is fictional: all names, data and bugs here are made up and none come from my employer.</p>
+<p class="note">Short on time? See the “Test cases” and “Bug report” tabs.</p>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" id="t-spec" aria-controls="p-spec" aria-selected="true">Spec (given)</button>
+<button role="tab" id="t-check" aria-controls="p-check" aria-selected="false">Dev checklist</button>
+<button role="tab" id="t-cases" aria-controls="p-cases" aria-selected="false">Test cases</button>
+<button role="tab" id="t-bug" aria-controls="p-bug" aria-selected="false">Bug report</button>
+<button role="tab" id="t-imp" aria-controls="p-imp" aria-selected="false">Improvement</button>
+<button role="tab" id="t-api" aria-controls="p-api" aria-selected="false">Network, SQL, logs</button>
+</div>
+
+<div class="panel" role="tabpanel" id="p-spec" aria-labelledby="t-spec">
+<p><b>User story.</b> As a student, I want to enter a promo code at checkout so that I pay less for a course subscription.</p>
+<h4>Acceptance criteria</h4>
+<ol>
+<li>Checkout has a “Promo code” field and an “Apply” button.</li>
+<li>A valid code gives a percentage discount. The summary shows the discount and the new total.</li>
+<li>Codes are not case-sensitive; spaces around the code are ignored.</li>
+<li>A code has an expiry date and can be used only once per student.</li>
+<li>Errors under the field: “Code not found”, “Code has expired”, “You have already used this code”.</li>
+<li>The code counts as used only after a successful payment. If the payment fails, the student can use the code again.</li>
+</ol>
+<p class="note"><b>Mockup texts:</b> summary lines “Discount: −$X” and “Total: $Y”; button “Pay $Y”; failure screen “Payment failed” with the “Back to checkout” button.</p>
+</div>
+
+<div class="panel" role="tabpanel" id="p-check" aria-labelledby="t-check" hidden>
+<p>Sent to developers right after grooming, before coding: a two-minute read on what will be tested and where to be careful. Where the spec is silent, I ask a question instead of inventing the expected result.</p>
+<div class="risk"><b>⚠️ Key risks</b>
+<ol>
+<li>The code is marked as used when payment starts, not after it succeeds, so a failed or cancelled payment uses it up (AC 6).</li>
+<li>Rounding: 15% off $29.99 may give different totals at checkout and on the payment page. → Question to PM: what is the rounding rule?</li>
+</ol></div>
+<h4>AC from the spec</h4>
+<ol>
+<li>Checkout has a “Promo code” field and an “Apply” button.</li>
+<li>A valid code gives a percentage discount; the summary shows the discount and the new total.</li>
+<li>Codes are not case-sensitive; spaces around them are ignored.</li>
+<li>A code has an expiry date and works once per student.</li>
+<li>Three errors under the field: “Code not found”, “Code has expired”, “You have already used this code”.</li>
+<li>The code counts as used only after a successful payment; if the payment fails, the student can use the code again.</li>
+<li>⚠️ Not in the spec: what happens on “Apply” with an empty field (disabled button or an error)? → Question to PM.</li>
+<li>⚠️ Not in the spec: “expires today” in the student’s time zone or the server’s? → Question to PM.</li>
+<li>⚠️ Not in the spec: can a student replace one code with another in the same order? → Question to PM.</li>
+<li>⚠️ Not in the spec: a code expires between “Apply” and payment: charge the discounted price or reject the payment? → Question to PM.</li>
+<li>⚠️ Not in the spec: a user with another role (for example, a teacher) applies a code: which error is shown? → Question to PM.</li>
+<li>⚠️ Not in the spec: can a code give 100% off, and if so, what happens at checkout? → Question to PM.</li>
+<li>⚠️ Not in the spec: should an applied code be reset after the student closes and reopens the payment pop-up or the checkout page? → Question to PM.</li>
+</ol>
+<div class="grid2">
+<div><h4>Functional scenarios</h4>
+<p class="note">Applying a code</p><ol>
+<li>A valid code shows the discount line and the new total.</li>
+<li>A lowercase code and a code with spaces around it are accepted.</li>
+<li>A code that expires today applies.</li>
+</ol>
+<p class="note">Paying</p><ol>
+<li>The total on the payment page matches the checkout summary.</li>
+<li>After a successful payment, the same student cannot apply the code again.</li>
+<li>Another student can still apply the same code.</li>
+</ol>
+<h4>Negative and edge cases</h4><ol>
+<li>A code that does not exist; a code that expired yesterday.</li>
+<li>Payment is declined, then the student applies the same code again.</li>
+<li>The student closes the payment page without paying, then applies the code again.</li>
+<li>The code expires between “Apply” and payment.</li>
+<li>The same student applies the code in two tabs and pays both orders: the code must be used only once (AC 4).</li>
+<li>A fast double click on “Apply”: only one request is sent and the discount is applied once.</li>
+<li>A user with another role applies a code.</li>
+</ol></div>
+<div><h4>Possible impact on other parts of the product</h4><ol>
+<li>Renewals: does the promo code apply when the subscription renews, or is the renewal charged at the standard price? → Question to PM.</li>
+<li>Admin revenue reports should show the amount paid, not the original price.</li>
+<li>Mobile apps: is the checkout the same as on the web? → Question to PM.</li>
+</ol></div>
+</div>
+</div>
+
+<div class="panel" role="tabpanel" id="p-cases" aria-labelledby="t-cases" hidden>
+<p>First I agree on the list of cases, then write them in full. Each case checks one thing, stands alone and has its own data; anything the spec does not define is marked TBD, not guessed.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Title</th><th>Refs</th><th>Priority</th><th>Type</th></tr></thead><tbody id="caseRows"></tbody></table></div>
+<p class="note"><b>Techniques.</b> Equivalence partitioning: valid code, lowercase with spaces, code not found. Boundary values: expires today / expired yesterday. State transition: applied → paid → used, and failed or cancelled payment. Error guessing: rounding, code expiring between “Apply” and payment, empty field, fast double click. Another role: a user who is not a student.</p>
+<h4>Section: Promo code at checkout</h4>
+<p><b>Sources:</b> spec “Promo codes at checkout”, AC 1–6, and mockup texts.<br><b>General preconditions:</b> the student is logged in; the payment sandbox has a test card that is always declined; codes are created in the admin panel.</p>
+<h4>C2. Valid code reduces the total</h4>
+<p class="note">Priority: High · Type: Regression · Estimate: 5m · Refs: AC 2</p>
+<ul>
+<li><b>Preconditions:</b> code <code>SPRING20</code>: 20%, not expired; <b>the student has not used it</b>; the student is on the checkout page for the “Monthly” plan ($30.00).</li>
+<li><b>Steps:</b> 1. Enter <code>SPRING20</code> in “Promo code”. 2. Click “Apply”.</li>
+<li><b>Expected Result:</b> 1. The summary shows “Discount: −$6.00” and “Total: $24.00”. 2. The “Pay” button shows $24.00.</li>
+</ul>
+<h4>C10. Failed payment does not use up the code</h4>
+<p class="note">Priority: High · Type: Regression · Estimate: 10m · Refs: AC 6</p>
+<ul>
+<li><b>Preconditions:</b> code <code>SPRING20</code>: 20%, not expired; the student has not used it; the student is on the checkout page for the “Monthly” plan ($30.00).</li>
+<li><b>Steps:</b> 1. Apply <code>SPRING20</code>. 2. Pay with the always-declined test card. 3. Click “Back to checkout”. 4. Apply <code>SPRING20</code> again.</li>
+<li><b>Expected Result:</b> 1. The payment fails; the subscription is not active. 2. The code applies again with no error; the total is $24.00.</li>
+</ul>
+<h4>C13. Code expires between “Apply” and payment</h4>
+<p class="note">Priority: Medium · Type: Functional · Estimate: 10m · Refs: AC 4</p>
+<ul>
+<li><b>Preconditions:</b> code <code>LAST20</code>: 20%, <b>expires in 5 minutes</b>; the student has not used it; the student is on the checkout page for the “Monthly” plan ($30.00).</li>
+<li><b>Steps:</b> 1. Apply <code>LAST20</code>. 2. Wait until the code expires. 3. Click “Pay $24.00”.</li>
+<li><b>Expected Result:</b> TBD — whether the payment goes through at $24.00 or is rejected, and what the student sees: the spec does not describe it (question sent to PM).</li>
+</ul>
+</div>
+
+<div class="panel" role="tabpanel" id="p-bug" aria-labelledby="t-bug" hidden>
+<p>My goal: a developer reproduces and fixes it without asking me anything. The expected result cites the spec, with no guesses about the cause. Database and log findings go into a separate “Technical details” comment.</p>
+<div class="ticket">
+<p><span class="tag">Bug</span><b>[Web] “You have already used this code” error after a declined payment on the checkout page</b></p>
+<p class="note">Severity: Major · Priority: High · Product: Web · Env: staging</p>
+<p><b>Pre-conditions:</b></p>
+<ol>
+<li>The user is registered and logged in to StudyNest with the Student role (test account) on <b>staging</b>,</li>
+<li>Promo code <code>SPRING20</code> exists: 20%, not expired, the student has not used it,</li>
+<li>The payment sandbox has a test card that is always declined,</li>
+<li>The user is on the checkout page for the “Monthly” plan ($30.00).</li>
+</ol>
+<p><b>STR:</b></p>
+<ol>
+<li>Enter <code>SPRING20</code> in the “Promo code” field and click the “Apply” button,</li>
+<li>Click the “Pay $24.00” button and pay with the always-declined test card,</li>
+<li>On the “Payment failed” screen, click the “Back to checkout” button,</li>
+<li>Enter <code>SPRING20</code> in the “Promo code” field and click the “Apply” button.</li>
+</ol>
+<p><b>Actual result:</b></p>
+<p>The error “You have already used this code” appears under the field. The total stays $30.00.</p>
+<p><b>Expected result:</b></p>
+<p>The code applies: the summary shows “Discount: −$6.00” and “Total: $24.00”.</p>
+<p>Source: spec “Promo codes at checkout”, AC 6.</p>
+<p><b>Additional info:</b></p>
+<ul>
+<li>does not reproduce when the student closes the payment page without paying,</li>
+<li>found by test case C10,</li>
+<li>technical details are in the comment.</li>
+</ul>
+<p><b>Environment:</b><br>macOS 15<br>Google Chrome 131<br>staging env</p>
+</div>
+<div class="ticket" style="margin-top:12px">
+<p><b>Technical details</b></p>
+<p>Database (staging, 12 Dec): a usage record for this student and code was created at step 2, while the order status is <code>payment_failed</code>. The logs show only <code>payment.failed</code> for this order, no <code>payment.succeeded</code>.</p>
+</div>
+</div>
+
+<div class="panel" role="tabpanel" id="p-imp" aria-labelledby="t-imp" hidden>
+<div class="ticket">
+<p><span class="tag b">Improvement</span><b>[Pending approval] Show the promo code expiry date in the order summary on the checkout page</b></p>
+<p class="note">[Pending approval]</p>
+<p><b>Use Case:</b></p>
+<p>Currently, the summary shows only “Discount: −$6.00” (AC 2). A student who applies a code and comes back the next day may see “Code has expired” and not understand why the price went up. Raised by the PO at the sprint demo; reproduced on staging.</p>
+<p><b>Solution options:</b></p>
+<ol>
+<li><b>Expiry date in the discount line.</b> “Discount (SPRING20, valid until 31 Dec): −$6.00”. Simple; makes the line longer on mobile,</li>
+<li><b>Warning when less than 24 hours remain.</b> A note under the summary. More visible; needs a new UI element and new copy,</li>
+<li><b>Keep as is, explain in the error.</b> “This code expired on 31 Dec”. Cheapest, but helps only after the problem occurs.</li>
+</ol>
+<p><b>Design:</b></p>
+<p><b>Acceptance criteria:</b></p>
+<ul class="ac">
+<li>☐ The expiry date shown matches the date set in the admin panel, in the same time zone as the expiry check (QA proposal).</li>
+</ul>
+<p>When implementing and testing, consider the impact on:</p>
+<ul>
+<li>all products (web, mobile apps),</li>
+<li>all locales,</li>
+<li>related features (receipt email, renewals).</li>
+</ul>
+</div>
+</div>
+
+<div class="panel" role="tabpanel" id="p-api" aria-labelledby="t-api" hidden>
+<p>The UI shows only part of the truth. For payments I also check what the client sent, what the backend saved and how the provider responded.</p>
+<h4>Requests (DevTools) — what the client sends and what the backend returns</h4>
+<pre><code>POST /api/checkout/promo
+{ "orderId": "ord_1024", "code": " spring20 " }
+
+Expected: 200, { "code": "SPRING20", "discount": 6.00, "total": 24.00 }
+Also: code "OLD20" → 422, reason "expired"</code></pre>
+<h4>Database (SQL) — is the code marked as used after a failed payment?</h4>
+<pre><code>SELECT o.status, u.created_at AS code_used_at
+FROM orders o
+LEFT JOIN promo_code_usages u ON u.order_id = o.id
+WHERE o.id = 'ord_1024';
+-- Expected: status = payment_failed, code_used_at is empty</code></pre>
+<h4>Logs (AWS CloudWatch)</h4>
+<ul>
+<li>Which webhook came from the provider, and what our backend responded with (200, not 500).</li>
+</ul>
+<h4>Mobile traffic (Charles / Proxyman)</h4>
+<p>If the mobile apps have checkout (open question to PM): check that on iOS and Android the app calls the same endpoint with the same body as the web app and shows the error the backend returns.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="ai"><div class="in">
+<h2>AI-assisted QA: six skills for Claude Code</h2>
+<p class="lead">I turned QA expertise and team rules into written procedures for an AI agent connected to Jira, TestRail, Confluence and the database (read-only access). Writing bug reports and test cases became 2–3 times faster, and developers and PMs on the team used the skills too. I also used AI to analyze test runs and move high-priority checks from release testing into the regression suite.</p>
+<div class="skills" id="skills"></div>
+<div class="rules">
+<div><b>Nothing invented</b>Unknown facts become “TBD”, never a guess.</div>
+<div><b>A source for every claim</b>Expected results cite the spec, task or PM decision.</div>
+<div><b>Human approval first</b>Nothing reaches Jira or TestRail before I approve it.</div>
+<div><b>Self-check after writing</b>The agent compares what it created with the approved draft.</div>
+</div>
+</div></section>
+
+<section class="band" id="path"><div class="in">
+<h2>From trainee to Middle QA and QA Analyst</h2>
+<p class="lead">I joined FlexReality as a QA Trainee in July 2023, became a Junior QA in September 2023 and a Middle QA in September 2024. From September 2026 I also worked as a QA Analyst: requirements review before development, test strategy and go/no-go recommendations. In December 2026 the project was shut down.</p>
+<div class="tl" id="tl"></div>
+<h3 style="margin-top:36px">Process and leadership</h3>
+<ul class="edu">
+<li><b>Mentoring:</b> guided new QA engineers through a structured 18-topic post-onboarding program and wrote QA documentation guidelines.</li>
+<li><b>Test documentation review:</b> from 2024, reviewed colleagues’ test cases and checklists.</li>
+<li><b>Releases:</b> gave go/no-go recommendations for releases and hotfixes at daily stand-ups, based on the testing status in Jira and TestRail.</li>
+<li><b>Bug triage and RCA:</b> led triage meetings and root cause analysis, and updated test cases so similar bugs no longer reached production.</li>
+<li><b>Shift-left:</b> reviewed requirements and wrote post-grooming checklists for developers.</li>
+<li><b>Feature demos:</b> after a feature was built and tested, demonstrated it to the team and stakeholders.</li>
+</ul>
+<h3 style="margin-top:36px">Earlier experience</h3>
+<ul class="edu">
+<li>Call Center Operator — On Clinic · Aug 2020 – Jan 2023</li>
+<li>Pharmacist — Pharmarost · Aug 2019 – Aug 2020</li>
+</ul>
+<h3 style="margin-top:36px">Education and certificates</h3>
+<ul class="edu">
+<li><b>Postman API Fundamentals Student Expert</b></li>
+<li><b>Manual QA Course</b> — Mate Academy · Oct 2022 – Jul 2023 · course projects on web and Android apps</li>
+<li><b>Specialist degree in Pharmacy</b> — National University of Pharmacy · 2015–2020</li>
+</ul>
+<h3 style="margin-top:36px">Toolbox</h3>
+<ul class="kw"><li>Manual testing</li><li>Smoke and sanity testing</li><li>Cross-browser testing</li><li>Agile (Scrum, Kanban)</li><li>Bug triage and RCA</li><li>Swagger</li><li>DBeaver</li><li>Qase</li><li>Testpad</li><li>Bull Dashboard</li><li>TestFlight</li><li>Android Studio</li><li>Genymotion</li><li>LiqPay / Fondy</li><li>Pairwise testing</li><li>BrowserStack</li><li>Stripe / payment webhooks</li><li>Test plans</li><li>Functional testing</li><li>Regression testing</li><li>Exploratory testing</li><li>Integration testing</li><li>Mobile testing (iOS / Android)</li><li>Requirements analysis</li><li>Test design</li><li>Test documentation</li><li>TestRail</li><li>Jira</li><li>Confluence</li><li>SQL / PostgreSQL</li><li>GraphQL</li><li>Postman</li><li>Chrome DevTools</li><li>AWS CloudWatch</li><li>Charles / Proxyman</li><li>LTI 1.3 / LMS</li><li>OAuth 2.0 / OpenID Connect</li><li>Payments and subscriptions</li><li>Role-based access</li><li>Localization</li><li>Mixpanel</li><li>Tracking plans</li><li>Real-time features</li><li>SaaS</li><li>EdTech</li><li>Claude Code</li><li>MCP</li><li>Shift-left testing</li></ul>
+</div></section>
+
+<footer class="band" id="contact"><div class="in grid2">
+<div>
+<h2>Let’s talk</h2>
+<p>Open to Middle QA Engineer roles — remote, hybrid or on-site in Lviv — in product or outsourcing companies. My strengths: web, mobile, integrations, payments and analytics. Happy to walk through any case above in detail.</p>
+</div>
+<ul class="contact">
+<li><span>Email</span><a href="mailto:popova.alina.job@gmail.com">popova.alina.job@gmail.com</a></li>
+<li><span>Telegram</span><a href="https://t.me/alinaay_y">@alinaay_y</a></li>
+<li><span>CV</span><a href="assets/Alina_Popova_QA_Engineer_CV.pdf" download>Download PDF</a></li>
+<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/alina-popova-8b8242266">alina-popova-8b8242266</a></li>
+<li><span>Location</span>Lviv, Ukraine · remote, hybrid or on-site</li>
+<li><span>Languages</span>Ukrainian (native), English (B1+)</li>
+</ul>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const sev=[["Critical / Blocker",92],["Major",1109],["Other",1168]];
+$('bars').innerHTML=sev.map(([k,v],i)=>`<div class="bar ${i===2?'lo':''}"><span>${k}</span><i style="width:${v/1168*100}%"></i><b>${Math.round(v/2369*100)}%</b></div>`).join('');
+
+const cases=[["C1", "Checkout shows the “Promo code” field and the “Apply” button", "AC 1", "Low", "Functional"], ["C2", "Valid code reduces the total", "AC 2", "High", "Regression"], ["C3", "Code is accepted [lowercase: spring20]", "AC 3", "Medium", "Functional"], ["C4", "Code is accepted [spaces around it: “ SPRING20 ”]", "AC 3", "Medium", "Functional"], ["C5", "Code applies [expires today]", "AC 4", "High", "Regression"], ["C6", "Same student cannot apply the code after a successful payment", "AC&nbsp;4,&nbsp;5,&nbsp;6", "High", "Regression"], ["C7", "Code used by one student applies for another student", "AC 4", "Medium", "Functional"], ["<i>Negative &amp; edge cases</i>", "", "", "", ""], ["C8", "“Code not found” error under the field [code does not exist]", "AC 5", "High", "Regression"], ["C9", "“Code has expired” error under the field [expired yesterday]", "AC&nbsp;4,&nbsp;5", "High", "Regression"], ["C10", "Failed payment does not use up the code", "AC 6", "High", "Regression"], ["C11", "Cancelled payment does not use up the code [student closes the payment page]", "AC 6", "High", "Regression"], ["C12", "Total matches at checkout and on the payment page [15% off $29.99] — exact total TBD, rounding rule not in spec", "AC 2", "Medium", "Functional"], ["C13", "Code expires between “Apply” and payment — TBD, question to PM", "AC 4", "Medium", "Functional"], ["C14", "“Apply” with an empty field — TBD: disabled button or error", "AC 1", "Low", "Functional"], ["C15", "Code is applied by a user with another role [teacher] — TBD: which error, question to PM", "AC 5", "Medium", "Functional"], ["C16", "No duplicate requests after a fast double click on “Apply”", "AC 2", "Medium", "Functional"]];
+$('caseRows').innerHTML=cases.map(r=>r[1]===''?`<tr class="grp"><td colspan="5">${r[0]}</td></tr>`:`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+
+const skills=[["Bug reports and improvements","Checks for duplicates and against the spec, queries the database, decides if the bug is frontend, backend or mobile, writes the ticket in the team format and creates it in Jira after approval."],["TestRail test cases","From spec and screenshots to cases in TestRail: checklist for approval, full cases with test design techniques, self-review, creation and verification."],["Checklist after grooming","A checklist for developers before coding: summarized acceptance criteria, gaps between product and technical descriptions, risks."],["Cases for decomposition","Short “title → expected result” cases so developers can check their technical plan, including impact on the whole product."],["Automation coverage","Maps each check in a case to developers’ unit, integration and end-to-end tests and marks cases as fully or partly automated."],["Skill workshop","My process for writing new skills against quality criteria, with an independent review by a separate agent."]];
+$('skills').innerHTML=skills.map(([h,p])=>`<div class="skill"><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const tl=[["2023","QA Trainee → Junior QA","Started on the lesson builder and the content marketplace."],["2024","Junior QA → Middle QA","Business modules: curricula, schools and classes, sign-up, payments, courses with certificates. From June 2024, test design was planned as a separate task in each sprint."],["2025","Mobile and textbooks","Interactive textbooks with offline mode, the mobile app, regression and triage, Mixpanel dashboards for release checks, and the most improvement tickets I filed in one year. Started testing the LMS integration in October."],["2026","Middle QA → QA Analyst (Sep)","LMS integration, the AI book-processing pipeline, a new admin panel, the test plan and test strategy for a second product, the analytics tracking plan, Claude Code skills."]];
+$('tl').innerHTML=tl.map(([y,n,p])=>`<div class="yr"><h3>${y}</h3><div class="n">${n}</div><p>${p}</p></div>`).join('');
+
+
+const cg=document.getElementById('cells'),cols=[150,210,270,330,390];let s='';
+[112,160,208,256,304].forEach((y,ri)=>cols.forEach((x,ci)=>{if(ri===3&&ci===3)return;s+=`<rect x="${x-4}" y="${y-22}" width="48" height="34" rx="7" fill="#e3edff"/><path d="M${x+10} ${y-5} l7 7 l13 -14" fill="none" stroke="#2d5bb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`}));
+cg.innerHTML=s;
+
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const show=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$(b.getAttribute('aria-controls')).hidden=!on})};
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b));b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];show(n);n.focus();n.scrollIntoView({block:'nearest',inline:'nearest'})}})});
+show(tabs[0]);
+}
+</script>
+</body>
+</html>
